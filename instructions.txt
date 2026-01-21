@@ -1,0 +1,3 @@
+créer une branche git
+push le code avec un read me
+mettre le lien vers le repos dans l'article
